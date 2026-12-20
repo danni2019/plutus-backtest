@@ -21,4 +21,6 @@ The [demo](examples/demo.py) uses five synthetic return observations, shifts sig
 
 ## History and license
 
-This [MIT-licensed release](LICENSE) retains 21 related source commits from July 2021 to January 2022. The extraction preserves author names and dates, replaces historical email addresses with non-deliverable aliases, and has new commit IDs.
+This release retains 21 related source commits from July 2021 to January 2022. The extraction preserves author names and dates, replaces historical email addresses with non-deliverable aliases, and has new commit IDs.
+
+This version is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). It excludes Anthropic and related parties as defined in Section 2. Earlier versions remain under the MIT license.
